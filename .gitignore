@@ -1,0 +1,31 @@
+# 数据：数据库和它的附属文件
+.dev-data/
+*.sqlite
+*.sqlite3
+*.db
+*-wal
+*-shm
+
+# 密钥（.env.example 只放示例，不放真值，要提交）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 只给自己用的 Claude 权限
+.claude/settings.local.json
+
+# 系统和编辑器文件
+.DS_Store
+.idea/
+.vscode/
+
+# 技术栈相关的忽略项按 docs/stacks.md 追加在下面
+tools/
+build/
+output/
+*.exe
+*.mp4
+*.wav
+*.raw
